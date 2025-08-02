@@ -1,67 +1,134 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CAP Garland, LLC</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f0f0f0;
-      color: #333;
-    }
-    header {
-      background-color: #003366;
-      color: white;
-      padding: 30px 20px;
-      text-align: center;
-    }
-    section {
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-    h1, h2 {
-      color: #003366;
-    }
-    .contact {
-      background: #fff;
-      padding: 20px;
-      border-left: 5px solid #003366;
-      margin-top: 30px;
-    }
-    footer {
-      background-color: #003366;
-      color: white;
-      text-align: center;
-      padding: 15px;
-      margin-top: 50px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic Mule LLC</title>
+    <style>
+        * {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif;}
+        body {background:#000; color:#fff; transition:background 0.4s, color 0.4s;}
+        .light-mode {background:#eaf4ff; color:#000;}
+        header {position:fixed; top:0; left:0; width:100%; background:rgba(0,0,0,0.85); padding:15px 30px; display:flex; justify-content:space-between; align-items:center; z-index:100;}
+        header.light-mode {background:rgba(234,244,255,0.95);}
+        header nav a {margin:0 15px; color:#2196f3; text-decoration:none; font-weight:600;}
+        header button {background:none; border:1px solid #64b5f6; color:#64b5f6; padding:5px 10px; border-radius:6px; cursor:pointer;}
+        section {padding:80px 20px; max-width:1100px; margin:auto; text-align:center;}
+        .hero {background:url('https://st26.stpulscen.ru/images/product/235/113/021_original.jpg') center/cover no-repeat; color:#fff; padding:150px 20px;}
+        .hero h1 {font-size:2.5rem; margin-bottom:20px; text-shadow:1px 1px 3px #000;}
+        .grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; margin-top:30px;}
+        .card {background:rgba(255,255,255,0.05); padding:20px; border-radius:10px; transition:transform 0.3s;}
+        .card:hover {transform:scale(1.05);}
+        .portfolio img {width:100%; border-radius:10px; transition:transform 0.3s;}
+        .portfolio img:hover {transform:scale(1.05);}
+        .counter {font-size:2rem; color:#64b5f6; margin-top:10px;}
+        .testimonial-card {background:rgba(255,255,255,0.05); padding:15px; border-radius:10px;}
+        .testimonial-card img {width:50px; height:50px; border-radius:50%; margin-bottom:10px;}
+        .contact form {display:flex; flex-direction:column; gap:10px;}
+        .contact input, .contact textarea {padding:10px; border-radius:5px; border:1px solid #ccc;}
+        .contact button {background:#2196f3; color:#000; padding:10px; border:none; border-radius:5px; cursor:pointer; font-weight:bold;}
+        footer {text-align:center; padding:20px; background:#111;}
+    </style>
 </head>
 <body>
-  <header>
-    <h1>CAP Garland, LLC</h1>
-    <p>Private Investment Fund</p>
-  </header>
+    <header>
+        <div><strong>Logic Mule LLC</strong></div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button id="modeToggle">☀️ / 🌙</button>
+    </header>
 
-  <section>
-    <h2>About Us</h2>
-    <p>CAP Garland, LLC is a Washington-based private investment fund focused on delivering value through diversified investment strategies.</p>
+    <section class="hero">
+        <h1>Innovative Storage and Logistics Solutions</h1>
+        <p>Logic Mule LLC - Irvine, CA</p>
+    </section>
 
-    <h2>Contact</h2>
-    <div class="contact">
-      <p><strong>Address:</strong> 915 W 2nd Ave, Spokane, WA 99201</p>
-      <p><strong>Email:</strong> <a href="mailto:ryanberg@capgarland.shop">ryanberg@capgarland.shop</a></p>
-      <p><strong>Phone:</strong> (509) 822-3850</p>
-    </div>
-  </section>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Logic Mule LLC provides state-of-the-art logistics and storage solutions, ensuring efficiency and reliability for our clients worldwide.</p>
+    </section>
 
-  <footer>
-    &copy; 2025 CAP Garland, LLC. All rights reserved.
-  </footer>
+    <section id="services">
+        <h2>Services</h2>
+        <div class="grid">
+            <div class="card">Warehouse management</div>
+            <div class="card">Transportation and delivery</div>
+            <div class="card">Inventory optimization</div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <h2>Portfolio</h2>
+        <div class="grid">
+            <img src="https://bradyprinter.ru/images/008/963/319/8963319/990xnoinc/stellazhidlyalotkovyaschikov.jpg" alt="portfolio1">
+            <img src="https://www.unipack.ru/light_editor_img/images/2015-2-26/file1424874026.jpg" alt="portfolio2">
+            <img src="https://avatars.mds.yandex.net/i?id=9f6a0504b9ce90ad0e59060efdee669b_l-7741114-images-thumbs&ref=rim&n=13&w=800&h=800" alt="portfolio3">
+            <img src="https://avatars.mds.yandex.net/i?id=aa19f69b6fcca272ec82cc4d14179801-4827005-images-thumbs&ref=rim&n=13&w=1000&h=1000" alt="portfolio4">
+        </div>
+    </section>
+
+    <section id="counters">
+        <h2>Our Achievements</h2>
+        <div class="grid">
+            <div><div class="counter" data-target="500">0</div><p>Happy Clients</p></div>
+            <div><div class="counter" data-target="300">0</div><p>Projects Completed</p></div>
+            <div><div class="counter" data-target="20">0</div><p>Years in Business</p></div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <h2>Testimonials</h2>
+        <div class="grid">
+            <div class="testimonial-card"><img src="https://i.pravatar.cc/50?1"><p>Logic Mule transformed our storage system!</p><strong>⭐⭐⭐⭐⭐</strong></div>
+            <div class="testimonial-card"><img src="https://i.pravatar.cc/50?2"><p>Fast and reliable logistics services.</p><strong>⭐⭐⭐⭐⭐</strong></div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p><strong>Address:</strong> Way Irvine, CA, 92618-8889 United States<br>
+           <strong>Email:</strong> contact@hnood.shop</p>
+        <iframe src="https://www.google.com/maps?q=Way+Irvine,+CA,+92618-8889&output=embed" width="100%" height="300" style="border:0; margin-top:20px; border-radius:10px;"></iframe>
+        <form>
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Message" rows="4" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Logic Mule LLC - All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Mode toggle
+        const toggleBtn = document.getElementById('modeToggle');
+        toggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+            document.querySelector('header').classList.toggle('light-mode');
+        });
+
+        // Counters animation
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+        counters.forEach(counter => {
+            const updateCount = () => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const increment = target / speed;
+                if(count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(updateCount, 20);
+                } else {
+                    counter.innerText = target;
+                }
+            }
+            updateCount();
+        });
+    </script>
 </body>
 </html>
